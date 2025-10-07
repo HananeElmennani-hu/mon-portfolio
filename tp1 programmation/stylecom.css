@@ -1,0 +1,176 @@
+.competences-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to right, rgb(255,255,255), rgb(255,236,200));
+  padding: 60px 20px;
+  text-align: center;
+  color: #222;
+}
+
+.competences-section h2 {
+  font-size: 2.5rem;
+  color: rgb(109,67,0);
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgba(109,67,0,0.5);
+}
+/* --- Navbar --- */
+nav {
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: rgb(109,67,0);
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links .link a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.links .link a:hover {
+    color: rgb(109,67,0);
+}
+
+.contact-btn a {
+    background-color: rgb(109,67,0);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.hamburg {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Dropdown menu for mobile */
+.dropdown {
+    display: none;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex-direction: column;
+}
+
+.dropdown .links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+}
+
+.dropdown .links a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.dropdown .links a:hover {
+    color: rgb(109,67,0);
+}
+
+.dropdown .cancel {
+    align-self: flex-end;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Media Queries for mobile */
+@media (max-width: 900px) {
+    .links {
+        display: none;
+    }
+
+    .hamburg {
+        display: block;
+        color: #222;
+    }
+
+    .dropdown.active {
+        display: flex;
+    }
+}
+
+.competences-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: stretch;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.competence-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.competence-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 25px rgba(109,67,0,0.3);
+}
+
+.competence-card i {
+  font-size: 3rem;
+  color: rgb(109,67,0);
+  margin-bottom: 15px;
+}
+
+.competence-card h3 {
+  color: rgb(109,67,0);
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.competence-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Dark Mode */
+.dark-mode .competences-section {
+  background: linear-gradient(to right, #1e1e1e, #333);
+  color: #eee;
+}
+
+.dark-mode .competence-card {
+  background: #2c2c2c;
+  box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.dark-mode .competence-card i,
+.dark-mode .competence-card h3 {
+  color: #ffb347;
+}

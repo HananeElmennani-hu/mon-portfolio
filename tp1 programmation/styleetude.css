@@ -1,0 +1,174 @@
+.etudes-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(to right, rgb(255,255,255), rgb(254,215,173));
+  color: #222;
+}
+nav {
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: rgb(109,67,0);
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links .link a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.links .link a:hover {
+    color: rgb(109,67,0);
+}
+
+.contact-btn a {
+    background-color: rgb(109,67,0);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.hamburg {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Dropdown menu for mobile */
+.dropdown {
+    display: none;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex-direction: column;
+}
+
+.dropdown .links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+}
+
+.dropdown .links a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.dropdown .links a:hover {
+    color: rgb(109,67,0);
+}
+
+.dropdown .cancel {
+    align-self: flex-end;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Media Queries for mobile */
+@media (max-width: 900px) {
+    .links {
+        display: none;
+    }
+
+    .hamburg {
+        display: block;
+        color: #222;
+    }
+
+    .dropdown.active {
+        display: flex;
+    }
+}
+
+
+.etudes-section h2 {
+  font-size: 2.5rem;
+  color: rgb(109,67,0);
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgb(109,67,0);
+}
+
+.etude-card {
+  background-color: #fff;
+  border-left: 6px solid rgb(109,67,0);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: 25px auto;
+  width: 80%;
+  max-width: 800px;
+  padding: 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.etude-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 25px rgba(109,67,0,0.3);
+}
+
+.etude-card h3 {
+  color: rgb(109,67,0);
+  margin-bottom: 10px;
+}
+
+.icon-etude {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 2rem;
+  color: rgb(109,67,0);
+  opacity: 0.3;
+}
+
+.dark-mode .etudes-section {
+  background: linear-gradient(to right, #1e1e1e, #333);
+  color: #eee;
+}
+
+.dark-mode .etude-card {
+  background: #2c2c2c;
+  border-left-color: #ffb347;
+  color: #eee;
+  box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.dark-mode .etude-card h3 {
+  color: #ffb347;
+}
+
+.dark-mode .icon-etude {
+  color: #ffb347;
+  opacity: 0.4;
+}

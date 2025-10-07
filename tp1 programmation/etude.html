@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Études - Hanane El Mennani</title>
+  <link rel="stylesheet" href="styleetude.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+       <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Hanane El Mennani</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="cv.html">Cv</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="etude.html">Études</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="com.html">Compétences</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="cv.html">Cv</a>
+                <a href="etudes.html">Études</a>
+                <a href="comp.html">Compétences</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+  <section class="etudes-section">
+    <h2 data-aos="fade-down" data-aos-duration="1000">🎓 Mes Études</h2>
+
+    <div class="etude-card" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+      <i class="fa-solid fa-laptop-code icon-etude"></i>
+      <h3>BTS Développement Web Full Stack</h3>
+      <p><strong>Établissement :</strong> Brevet de Technicien Supérieur (BTS) Essaouira</p>
+      <p><strong>Période :</strong> 2024 - 2025</p>
+      <p>
+        Cette formation me permet de maîtriser les langages du web (HTML, CSS, JavaScript, PHP, SQL...) 
+        et d’acquérir une solide expérience dans la conception, le développement et la gestion de projets web complets.
+      </p>
+    </div>
+
+    <div class="etude-card" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+      <i class="fa-solid fa-flask icon-etude"></i>
+      <h3>Baccalauréat Sciences Physiques</h3>
+      <p><strong>Établissement :</strong> Lycée Omar Ibn Al Khattab – Agdal</p>
+      <p><strong>Année d’obtention :</strong> 2023_2024</p>
+      <p>
+        Ce parcours scientifique m’a aidée à développer une forte capacité d’analyse, de logique et de rigueur, 
+        des qualités essentielles dans le domaine du développement web.
+      </p>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  function hamburg() {
+      document.querySelector('.dropdown').classList.add('active');
+  }
+
+  function cancel() {
+      document.querySelector('.dropdown').classList.remove('active');
+  }
+</script>
+
+
+</body>
+</html>

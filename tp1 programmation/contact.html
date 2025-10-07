@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hanane El Mennani</title>
+  <link rel="stylesheet" href="stylecontact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+      <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Hanane El Mennani</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="cv.html">Cv</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="etude.html">Études</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="com.html">Compétences</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="cv.html">Cv</a>
+                <a href="etudes.html">Études</a>
+                <a href="comp.html">Compétences</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+  <section class="contact-section">
+    <h2 data-aos="fade-down" data-aos-duration="1000">📞 Contactez-moi</h2>
+    <p class="intro" data-aos="fade-up" data-aos-delay="200">
+      Si vous souhaitez me poser une question, collaborer sur un projet ou simplement dire bonjour, n'hésitez pas à me contacter !
+    </p>
+
+    <div class="contact-container">
+      <div class="contact-info" data-aos="fade-right" data-aos-delay="300">
+        <h3>Informations</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Agadir, Maroc</p>
+        <p><i class="fa-solid fa-envelope"></i> hanane_elmennanii2@icloud.com</p>
+        <p><i class="fa-solid fa-phone"></i> +212 6 37 99 70 21</p>
+
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/HananeElmennani-hu"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form" data-aos="fade-left" data-aos-delay="400">
+        <form action="#" method="post">
+          <input type="text" name="name" placeholder="Votre nom" required>
+          <input type="email" name="email" placeholder="Votre email" required>
+          <textarea name="message" placeholder="Votre message..." rows="5" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  // Hamburger menu
+  function hamburg() {
+      document.querySelector('.dropdown').classList.add('active');
+  }
+
+  function cancel() {
+      document.querySelector('.dropdown').classList.remove('active');
+  }
+</script>
+</body>
+</html>

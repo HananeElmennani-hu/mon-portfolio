@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - HANANE EL MENNANI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style-cv.css">
+</head>
+<body>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Hanane El Mennani</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="cv.html">Cv</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="etude.html">Études</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="com.html">Compétences</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="cv.html">Cv</a>
+                <a href="etudes.html">Études</a>
+                <a href="comp.html">Compétences</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="cv-container">
+        
+        <div class="left-column">
+            <div class="photo-area">
+                <img src="main.jpg" alt="Photo de Hanane El Mennani">
+            </div>
+
+            <div class="section contact">
+                <h2><i class="fas fa-address-book"></i> Coordonnées</h2>
+                <p><strong>Téléphone :</strong> 0637997021 </p>
+                <p><strong>Email :</strong> hanan_elmennanii2@icloud.com </p>
+                <p><strong>Localisation :</strong> Agadir, Ait Melloul </p>
+            </div>
+
+            <div class="section profile">
+                <h2><i class="fas fa-user-circle"></i> Profil Étudiant</h2>
+                <p class="description">
+                    <p>
+  Étudiante en <strong>BTS Développement Web</strong>, sérieuse, motivée et passionnée par les technologies du web.  
+  J'ai acquis des compétences solides en <strong>HTML, CSS, JavaScript, PHP, Python, SQL</strong> ainsi qu'en modélisation de base de données avec <strong>Merise</strong>.
+</p>
+
+                </p>
+                
+            </div>
+
+            <div class="section languages">
+                <h2><i class="fas fa-globe"></i> Langues</h2>
+                <ul>
+                    <li>Français</li>
+                    <li>Arabe </li>
+                    <li>Anglais </li>
+                </ul>
+            </div>
+
+            <div class="section interests">
+                <h2><i class="fas fa-heart"></i> Centres d'Intérêt</h2>
+                <ul>
+                    <li>Lecture </li>
+                    <li>Écoute de podcasts </li>
+                    <li>Gym </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="header-name">
+                <h1>HANANE EL MENNANI</h1>
+                <h2>Étudiante en Développement Web Full Stack </h2>
+            </div>
+            
+            <div class="section experience">
+                <h2><i class="fas fa-briefcase"></i> Expérience Professionnelle (Projet)</h2>
+                <div class="timeline-item">
+                    <h3>Création des sites web </h3>
+                    <ul>
+                        <li>Technologies utilisées : HTML, CSS, JavaScript </li>
+                        <li>Conception et développement d'un site web responsive.</li>
+                        <li>Développement d'un site web statique en HTML, CSS et JavaScript.</li>
+                        <li>Utilisation des animations CSS pour améliorer l'expérience utilisateur.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section education">
+                <h2><i class="fas fa-graduation-cap"></i> Formation</h2>
+                
+                <div class="timeline-item">
+                    <h3>Brevet de Technicien Supérieur (BTS) </h3>
+                    <p class="date">2024 - 2025 (1ère année) </p>
+                    <p class="school">Développement Web Full Stack, Essaouira </p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3>Baccalauréat - Science Physique </h3>
+                    <p class="date">2023 - 2024 </p>
+                </div>
+            </div>
+
+            <div class="section skills">
+                <h2><i class="fas fa-laptop-code"></i> Compétences</h2>
+                
+                <div class="skill-category">
+                    <h3>Techniques (Hard Skills)</h3>
+                    <div class="skill-bar" data-skill="HTML">
+                        <div class="progress" data-level="90"><span>HTML</span></div>
+                    </div>
+                    <div class="skill-bar" data-skill="CSS">
+                        <div class="progress" data-level="85"><span>CSS</span></div>
+                    </div>
+                    <div class="skill-bar" data-skill="JavaScript">
+                        <div class="progress" data-level="75"><span>JavaScript</span></div>
+                    </div>
+                    <div class="skill-bar" data-skill="PHP/SQL">
+                        <div class="progress" data-level="65"><span>PHP/SQL/Merise</span></div>
+                    </div>
+                    <div class="skill-bar" data-skill="Python">
+                        <div class="progress" data-level="55"><span>Python</span></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Comportementales (Soft Skills)</h3>
+                    <ul>
+                        <li>Travail en équipe </li>
+                        <li>Adaptabilité </li>
+                        <li>Gestion du temps </li>
+                        <li>Capacités d'organisation </li>
+                        <li>Communication </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script-cv.js"></script>
+    <script>
+  // Hamburger menu
+  function hamburg() {
+      document.querySelector('.dropdown').classList.add('active');
+  }
+
+  function cancel() {
+      document.querySelector('.dropdown').classList.remove('active');
+  }
+</script>
+</body>
+</html>
